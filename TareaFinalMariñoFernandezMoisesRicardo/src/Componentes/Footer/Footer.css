@@ -1,0 +1,90 @@
+.footer {
+  background: linear-gradient(135deg, #5a0000, #7e0000, #240046);
+  color: white;
+  margin-top: auto;
+  border-top: 4px solid gold;
+  box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.4);
+}
+
+.f1 {
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.footer h5 {
+  color: gold;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.6);
+}
+
+.footer hr {
+  border: 1px solid gold;
+  opacity: 0.8;
+}
+
+.footer-direccion {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-enlace {
+  padding-left: 5px;
+  color: white;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.footer-enlace:hover {
+  color: gold;
+  transform: translateX(5px);
+  text-shadow: 0 0 8px gold;
+}
+
+.i-footer {
+  margin-right: 6px;
+  padding-right: 15px;
+  font-size: 30px;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.i-footer:hover {
+  color: gold;
+  transform: scale(1.2) rotate(10deg);
+  text-shadow: 0 0 15px gold;
+}
+
+.icon-direccion {
+  font-size: 24px;
+  color: gold;
+}
+
+.footer-titulo {
+  font-family: "Open Sans", sans-serif;
+}
+
+/* Animación de entrada */
+
+.footer .col-md-3 {
+  transition: transform 0.3s ease;
+}
+
+.footer .col-md-3:hover {
+  transform: translateY(-8px);
+}
+
+/* Responsive */
+
+@media (max-width: 767px) {
+  .footer {
+    text-align: center;
+  }
+
+  .footer .col-md-3 {
+    margin-bottom: 25px;
+  }
+}

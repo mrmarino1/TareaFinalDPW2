@@ -1,0 +1,313 @@
+.fondo-coleccion {
+  min-height: 100vh;
+
+  background: radial-gradient(
+      circle at top left,
+      rgba(0, 104, 71, 0.25),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at top right,
+      rgba(0, 40, 104, 0.25),
+      transparent 35%
+    ),
+    radial-gradient(circle at bottom, rgba(216, 6, 33, 0.25), transparent 35%),
+    linear-gradient(135deg, #f5fff8, #eef5ff, #fff5f5);
+}
+
+.titulo-coleccion {
+  text-align: center;
+
+  font-size: 3rem;
+  font-weight: bold;
+
+  color: #002868;
+
+  text-shadow: 0 0 10px #006847, 0 0 20px #002868, 0 0 30px #d80621;
+
+  margin-bottom: 20px;
+}
+
+.titulo-coleccion::after {
+  content: "|";
+
+  animation: cursor 0.8s infinite;
+}
+
+@keyframes cursor {
+  0% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+.contador {
+  text-align: center;
+
+  font-size: 1.3rem;
+
+  font-weight: bold;
+
+  color: #002868;
+
+  margin-bottom: 30px;
+}
+
+.formulario-coleccion {
+  background: rgba(255, 255, 255, 0.92);
+
+  padding: 30px;
+
+  border-radius: 25px;
+
+  box-shadow: 0 0 10px rgba(0, 104, 71, 0.3), 0 0 15px rgba(0, 40, 104, 0.3),
+    0 0 20px rgba(216, 6, 33, 0.3);
+
+  margin-bottom: 30px;
+}
+
+.formulario-coleccion label {
+  font-weight: bold;
+  color: #002868;
+}
+
+.form-control {
+  border-radius: 15px !important;
+
+  border: 2px solid #d9d9d9 !important;
+
+  transition: 0.3s;
+}
+
+.form-control:focus {
+  border-color: #006847 !important;
+
+  box-shadow: 0 0 10px rgba(0, 104, 71, 0.4) !important;
+}
+
+.btn-agregar {
+  background: linear-gradient(45deg, #006847, #00b96b) !important;
+
+  color: white !important;
+
+  border: none !important;
+
+  border-radius: 20px !important;
+
+  padding: 12px 25px !important;
+
+  font-weight: bold !important;
+
+  transition: all 0.3s ease;
+}
+
+.btn-agregar:hover {
+  transform: translateY(-4px) scale(1.05);
+
+  box-shadow: 0 0 15px #006847, 0 0 30px #00b96b;
+}
+
+.separador {
+  border: none;
+
+  height: 4px;
+
+  background: linear-gradient(90deg, #006847, #002868, #d80621);
+
+  margin: 40px 0;
+}
+
+.card-figurita {
+  border: none !important;
+
+  border-radius: 25px !important;
+
+  overflow: hidden;
+
+  background: white;
+
+  transition: all 0.4s ease;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+
+  position: relative;
+}
+
+.card-figurita:hover {
+  transform: translateY(-10px);
+
+  box-shadow: 0 0 15px #006847, 0 0 25px #002868, 0 0 35px #d80621;
+}
+
+.card-figurita .card-body {
+  padding: 25px;
+}
+
+.card-figurita h4 {
+  text-align: center;
+
+  background: linear-gradient(90deg, #006847, #002868, #d80621);
+
+  color: white;
+
+  padding: 12px;
+
+  border-radius: 15px;
+
+  font-weight: bold;
+
+  margin-bottom: 20px;
+}
+
+.card-figurita p {
+  font-size: 1rem;
+}
+
+.card-figurita strong {
+  color: #7e0000;
+}
+
+/* TARJETA CROMADA */
+
+.figurita-cromada {
+  background: linear-gradient(
+    135deg,
+    #ffffff,
+    #e8e8e8,
+    #cfcfcf,
+    #ffffff,
+    #d8d8d8,
+    #ffffff
+  ) !important;
+
+  border: 3px solid silver !important;
+
+  box-shadow: 0 0 15px silver, 0 0 25px white, 0 0 35px #d9d9d9 !important;
+}
+
+.figurita-cromada::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: -120%;
+
+  width: 60%;
+  height: 100%;
+
+  background: rgba(255, 255, 255, 0.45);
+
+  transform: skewX(-25deg);
+
+  animation: reflejoCromado 3s infinite;
+}
+
+@keyframes reflejoCromado {
+  0% {
+    left: -120%;
+  }
+
+  100% {
+    left: 150%;
+  }
+}
+
+.figurita-cromada h4 {
+  background: linear-gradient(90deg, #8d8d8d, #dcdcdc, #8d8d8d);
+  color: #222;
+}
+
+/* BADGES */
+
+.badge-cromado {
+  display: inline-block;
+
+  padding: 8px 15px;
+
+  border-radius: 25px;
+
+  font-weight: bold;
+
+  color: #222;
+
+  background: linear-gradient(
+    135deg,
+    #ffffff,
+    #d9d9d9,
+    #ffffff,
+    #bfbfbf,
+    #ffffff
+  );
+
+  box-shadow: 0 0 8px silver, 0 0 15px white;
+
+  animation: brilloCromado 2s infinite;
+}
+
+.badge-normal {
+  display: inline-block;
+
+  padding: 8px 15px;
+
+  border-radius: 25px;
+
+  font-weight: bold;
+
+  color: white;
+
+  background: #666;
+}
+
+@keyframes brilloCromado {
+  0% {
+    box-shadow: 0 0 5px silver;
+  }
+
+  50% {
+    box-shadow: 0 0 15px white, 0 0 25px silver;
+  }
+
+  100% {
+    box-shadow: 0 0 5px silver;
+  }
+}
+
+/* BOTÓN CROMADO */
+
+.btn-cromado {
+  border-radius: 20px !important;
+
+  font-weight: bold !important;
+
+  transition: all 0.3s ease !important;
+}
+
+.btn-cromado:hover {
+  transform: scale(1.08);
+
+  box-shadow: 0 0 12px white, 0 0 25px silver;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .titulo-coleccion {
+    font-size: 2rem;
+  }
+
+  .formulario-coleccion {
+    padding: 20px;
+  }
+
+  .btn-agregar {
+    width: 100%;
+  }
+}
